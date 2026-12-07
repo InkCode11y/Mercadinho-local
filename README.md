@@ -4,7 +4,7 @@ Projeto avaliativo da disciplina de **UX | UI Design** (2º período de Sistemas
 
 ## Links e Artefatos do Projeto
 
-* **Aplicação Web (Base44):** [Acessar Base44](https://app.base44.com/apps/6b155e299a9463b2550e92ab/editor/preview)
+* **Aplicação Web (Base44):** [Acessar Base44](https://mercado-bairro-go.base44.app)
 * **Ideação (IdeaMap):** [Acessar IdeaMap](https://ideamap.ai/join/qyqx4we9ycmsuva)
 * **Protótipo / Arquitetura (Figma):** [Acessar Figma](https://www.figma.com/board/huA1EdqDvNUPwrfuIwRFe2/Sem-t%C3%ADtulo?node-id=0-1&t=lqKXTKBEAUWristC-1)
 * **Wireframe / Fluxos (Miro):** [Acessar Miro (Wireframe)](https://miro.com/welcomeonboard/dndCVFF0WDJGVTNvNEd2WmQ2V1FVclNKcUQrYjd4MG1RcmlRT0t2dWNZRi8xaThpU2d3Q2F6TE1RZ3lpRzk2OFMwNWlQeXN4aXRURzl1aUtiVWQzVERNb2VxZllucTU4VGxzdEFIaXBCU2t6ZWNlZllrVGlVNGRmb1FZS0hVVG5BS2NFMDFkcUNFSnM0d3FEN050ekl3PT0hdjE=?share_link_id=790272633753)
