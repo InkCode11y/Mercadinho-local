@@ -6,7 +6,7 @@ Projeto avaliativo da disciplina de **UX | UI Design** (2º período de Sistemas
 
 * **Aplicação Web (Base44):** [Acessar Base44](https://app.base44.com/apps/6b155e299a9463b2550e92ab/editor/preview)
 * **Ideação (IdeaMap):** [Acessar IdeaMap](https://ideamap.ai/join/qyqx4we9ycmsuva)
-* **Protótipo / Arquitetura (Figma):** [Acessar Figma](https://www.figma.com/board/sWkafZv1UXtDJoPaXLiO0H/Sem-t%C3%ADtulo?node-id=0-1&t=LOL3QGyxgfM2J7s8-1)
+* **Protótipo / Arquitetura (Figma):** [Acessar Figma](https://www.figma.com/board/huA1EdqDvNUPwrfuIwRFe2/Sem-t%C3%ADtulo?node-id=0-1&t=lqKXTKBEAUWristC-1)
 * **Wireframe / Fluxos (Miro):** [Acessar Miro (Wireframe)](https://miro.com/welcomeonboard/dndCVFF0WDJGVTNvNEd2WmQ2V1FVclNKcUQrYjd4MG1RcmlRT0t2dWNZRi8xaThpU2d3Q2F6TE1RZ3lpRzk2OFMwNWlQeXN4aXRURzl1aUtiVWQzVERNb2VxZllucTU4VGxzdEFIaXBCU2t6ZWNlZllrVGlVNGRmb1FZS0hVVG5BS2NFMDFkcUNFSnM0d3FEN050ekl3PT0hdjE=?share_link_id=790272633753)
 * **Diagramação e Sitemap (Miro):** [Acessar Miro (Fluxos)](https://miro.com/welcomeonboard/REJKUllYVkE1ZzBtUzdlWWZ6QjFaelhtWjV0eVZxSDR3NThVaW5tc2Y4ckxobzl6Qldta08wWWtLaU5WaFhoQzdqZWFtSGZIeThBRUpyT1hTZi9HWnpNb2VxZllucTU4VGxzdEFIaXBCU25laVUxeTBwbHp2M2JNdFdlRHptdEhNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=694954953476)
 
